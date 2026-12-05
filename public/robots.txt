@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://icx.teammirae.com/sitemap.xml
