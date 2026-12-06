@@ -139,6 +139,7 @@ th.lab { color: var(--muted); }
 .steps { margin: 16px 0 20px; padding-left: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; gap: 8px; }
 .steps li::before { content: counter(s, decimal-leading-zero); font: 600 13px/24px var(--mono); color: var(--accent); }
+.join-note { margin: -4px 0 20px; color: var(--muted); font-size: 15px; }
 .ppl { list-style: none; margin: 0 0 20px; padding: 0; }
 .ppl li { display: flex; flex-wrap: wrap; gap: 0 12px; padding: 8px 0; border-bottom: 1px solid var(--border); }
 .ppl li:first-child { border-top: 1px solid var(--border); }
